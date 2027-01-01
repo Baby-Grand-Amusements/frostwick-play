@@ -1,6 +1,6 @@
 # Frostwick • The Longest Night
 
-**[Play in your browser](https://dills122.github.io/frostwick-play/)**
+**[Play in your browser](https://baby-grand-amusements.github.io/frostwick-play/)**
 
 This repository hosts the game build for GitHub Pages. Keep the MP3 files beside `index.html` so the game can load its audio.
 
